@@ -9,8 +9,7 @@ The search itself is the easy part. Most of this code exists to make the
 score **trustworthy on noisy hardware** and to **keep the machine away from
 gains that only fail after a while**.
 
-Portfolio write-up: [Letting a Swarm Tune the Machine](TODO-add-post-03-url)
-<!-- TODO: replace with the live URL of the post_03 page before publishing -->
+Portfolio write-up: [Letting a Swarm Tune the Machine](https://andresgaona7.github.io/posts/post_03/)
 
 ## What the code shows
 
